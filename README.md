@@ -16,7 +16,7 @@ engineering discipline.
 
 | Module | Topic | Repo | Status |
 |---|---|---|---|
-| Workshop 1 | AI-Native Developer Workflow | coming soon | ⏳ |
+| Workshop 1 | AI-Native Developer Workflow | [repo](https://github.com/scastrodri/ai-native-developer-workflow/tree/main) | ⏳ |
 | Module 2 | Build and Ship an AI-Assisted Full-Stack App | coming soon | ⏳ |
 | Module 3 | Coding Agent Capabilities: MCP, Skills, Plugins | coming soon | ⏳ |
 | Module 4 | Open-Source AI Tools for Security, Audit, and DevOps | coming soon | ⏳ |
